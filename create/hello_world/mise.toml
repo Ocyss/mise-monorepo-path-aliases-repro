@@ -1,0 +1,4 @@
+[tasks.toml]
+description = "TOML task with alias"
+alias = "t"
+run = "echo hello from mise.toml"

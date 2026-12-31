@@ -1,0 +1,13 @@
+monorepo_root = true
+
+[settings]
+experimental = true
+
+[task_config]
+shell = "mise"
+
+[monorepo]
+config_roots = ["create/hello_world"]
+
+[monorepo.path_aliases]
+h = "create/hello_world"

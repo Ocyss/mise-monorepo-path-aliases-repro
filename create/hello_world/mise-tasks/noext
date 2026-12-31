@@ -1,0 +1,4 @@
+#!/usr/bin/env sh
+#MISE description="Extensionless file task"
+#MISE shell="mise"
+echo "hello from mise-tasks/noext"
